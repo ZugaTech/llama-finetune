@@ -1,6 +1,6 @@
-# CodeLlama Fine-Tuning Pipeline (QLoRA)
+﻿# CodeLlama Fine-Tuning Pipeline (QLoRA)
 
-A full toolchain to build, train, and host fine-tuned developer coding assistants leveraging HuggingFace PEFT and QLoRA quantization frameworks. Extends CodeLlama base weights.
+A full toolchain to build, train and host fine-tuned developer coding assistants leveraging HuggingFace PEFT and QLoRA quantization frameworks. Extends CodeLlama base weights.
 
 ## Hardware Requirements
 | Action | GPU | CPU | Memory |
