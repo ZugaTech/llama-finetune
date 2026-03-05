@@ -1,0 +1,11 @@
+data/raw/
+data/processed/
+*.bin
+*.pt
+*.safetensors
+outputs/
+runs/
+__pycache__
+.env
+
+.env
