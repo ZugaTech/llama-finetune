@@ -1,0 +1,8 @@
+model_id: "codellama/CodeLlama-7b-hf"
+dataset_path: "data/processed/train.jsonl"
+output_dir: "./outputs"
+num_epochs: 3
+batch_size: 1
+gradient_accumulation: 16
+learning_rate: "2e-4"
+max_seq_length: 1024
